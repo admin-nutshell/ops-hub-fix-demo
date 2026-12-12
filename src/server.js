@@ -7,7 +7,7 @@ const { exec } = require("node:child_process");
 const url = require("node:url");
 
 function listDirectory(dir, callback) {
-  exec("ls " + dir, (err, stdout) => callback(err, stdout));
+  exec("ls", [dir], (err, stdout) => callback(err, stdout));
 }
 
 function createServer() {
